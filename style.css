@@ -1,0 +1,79 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+
+  /************** Text *********************/
+}
+h1 {
+  font-family: "Archivo Narrow", sans-serif;
+  font-optical-sizing: auto;
+  font-style: italic;
+  font-size: 60px;
+  padding: 5px 250px 5px 25px;
+  border-style: solid none solid none;
+}
+h2 {
+  font-family: "Antic Slab", serif;
+  font-style: normal;
+  font-size: 30px;
+}
+h3 {
+  font-family: "Antic Slab", serif;
+  border-left: 5px solid black;
+  border-top-left-radius: 20%;
+  padding: 5px;
+  font-size: 20px;
+}
+
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-block: 1rem;
+}
+
+dd {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-bottom: 1rem;
+  font-size: 25px;
+}
+dt {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*************** Sections *******************/
+header {
+  background-image: repeating-radial-gradient(
+    circle at 100% 100%,
+    #969191,
+    #444343,
+    #1a1a1a,
+    #000
+  );
+
+  padding: 15px;
+}
+li {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main {
+  padding: 15px;
+
+  background-image: repeating-radial-gradient(
+    circle at 0 0,
+    #eae7e7,
+    rgb(168, 165, 165),
+    rgb(131, 234, 255)
+  );
+}
